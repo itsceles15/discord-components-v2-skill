@@ -1,0 +1,18 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Previews (excluded from repository)
+preview.html
+
+# Local backups & previous bot snapshots
+*.backup.json
+*.prev-bot.json
+
+# Editor / agent / OS / Node artifacts
+.claude/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

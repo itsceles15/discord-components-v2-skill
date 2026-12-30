@@ -1,0 +1,15 @@
+{
+  "name": "discord-components-v2-skill",
+  "version": "1.0.0",
+  "description": "Discord Components V2 design system skill (31 templates, zero-dependency helpers) and 2,000 custom emote tiles.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check discord-components-v2/resources/emotes.js && node --check discord-components-v2/resources/componentsV2.js && node --check emote/scripts/upload-emojis.mjs && node emote/scripts/upload-emojis.mjs --dry-run",
+    "emojis:dry": "node emote/scripts/upload-emojis.mjs --dry-run",
+    "emojis:upload": "node emote/scripts/upload-emojis.mjs"
+  }
+}
